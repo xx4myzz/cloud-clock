@@ -1,37 +1,11 @@
-// BEGIN OUTLINING (AND OPTIONALLY WRITING) THE CODE FOR YOUR CLOCK
-	// write the code in draw()
-	// you only need to write instructions in English
-	//  outline (step-by-step/ line-by-line) how you think your clock needs to work with code
-	// you can also try to begin coding--that is, writing your code in JavaScript/P5
-	// but the most important thing is to outline in as much detail as possible
-	// feel free to cut-and-paste modified examples from the clock_examplesAndDraft files
-
-//COMMENTS
-	// remember, you can comment and uncomment a whole block of text
-	// by selecting the text and pressing command / (mac) or control / (windows)
 
 function setup() {
-//   this line sets up the canvas that will be drawn on
-// this makes it the size of the browser
-// this is the only time you should use windowWidth,windowHeight
-// after creating the canvas, use width and height
 	createCanvas(windowWidth,windowHeight);
 	noStroke();
 	rectMode(CENTER);
 }
 
 function draw() {
-// 	let timeString = hour() + ":" + minute() + ":" + second()
-	//console.log(timeString)
-
-//   background(102)
-//   textSize(50)
-//   fill(0)
-// this time string is to help you debug...comment it out in your final submission
-//   	text(timeString,500,100)
-  
-// WRITE YOUR CODE OUTLINE (AND JAVASCRIPT/P5 HERE)
-// BETWEEN HERE
 	let hour24 = hour();
 	let min = minute();
 	let sec = second();
@@ -54,9 +28,6 @@ function draw() {
 	//SecCloud(x, y)
 	let secX = map(sec, 0, 59, width * 0.06, width * 0.94);
 	SecCloud(secX, minY - 5);
-
-// AND HERE
-// your outline should he commented out, so use these: //
 }
 
 //Sky function for the background, i want to mimic the actual sky
